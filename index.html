@@ -17,7 +17,8 @@
             <a href="#tentang">Tentang</a>
             <a href="#skill">Skill</a>
             <a href="#tugas">Work</a>
-            <input type="checkbox" onclick="document.body.classList.toggle('light')" name="" id="">
+            <input type="checkbox" onclick="document.body.classList.toggle('light')" name="" id=""
+                style="cursor: pointer;">
         </ul>
     </header>
     <div class="opening" id="opening">
@@ -48,15 +49,14 @@
                 </div>
                 <!-- Canva -->
                 <div class="card-media">
-                    <a href="https://ahmd-san.my.canva.site/creativeportfolio" target="_blank"><img src="./img/canva-svgrepo-com.svg"
-                            alt=""></a>
+                    <a href="https://ahmd-san.my.canva.site/creativeportfolio" target="_blank"><img
+                            src="./img/canva-svgrepo-com.svg" alt=""></a>
                 </div>
             </div>
             <div>_____</div>
         </div>
         <div class="side-opening">
-            <img src="./img/jogja.jpg" alt="" style="width: 500px; height: 500px; object-fit: cover; border-radius: 50%; margin-top: 30px; border: 5px solid gold; margin-bottom: 30px;
-">
+            <img src="./img/jogja.jpg" alt="" style="width: 500px; height: 500px; object-fit: cover; border-radius: 50%; margin-top: 30px; box-shadow: 0 1px 25px 0px gold; margin-bottom: 30px;">
         </div>
     </div>
 
@@ -82,39 +82,45 @@
             </div>
         </section>
 
-        <section class="task-section" id="skill">
+        <section class="task-section">
             <h2 class="tittle-task">What i <span class="underlined"><strong>Learned </strong></span> </h2>
-            <div class="card">
+            <div class="card" id="skill">
                 <!-- card 1 -->
-                <div class="card-tugas" data-link="https://id.wikipedia.org/wiki/HTML" id="button" onclick="openLinkInNewTab(this)">
+                <div class="card-tugas" data-link="https://id.wikipedia.org/wiki/HTML" id="button"
+                    onclick="openLinkInNewTab(this)">
                     <img src="./img/html.svg" alt="" class="ikon">
                     <h3>HTML5 </h3>
 
                 </div>
                 <!-- card 2 -->
-                <div class="card-tugas" id="button" onclick="openLinkInNewTab(this)" data-link="https://id.wikipedia.org/wiki/JavaScript">
+                <div class="card-tugas" id="button" onclick="openLinkInNewTab(this)"
+                    data-link="https://id.wikipedia.org/wiki/JavaScript">
                     <img src="./img/js.svg" alt="" class="ikon">
                     <h3>JAVASCRIPT</h3>
 
                 </div>
                 <!-- card 3 -->
-                <div class="card-tugas" id="button" onclick="openLinkInNewTab(this)" data-link="https://id.wikipedia.org/wiki/CSS">
+                <div class="card-tugas" id="button" onclick="openLinkInNewTab(this)"
+                    data-link="https://id.wikipedia.org/wiki/CSS">
                     <img src="./img/css.svg" alt="" class="ikon">
                     <h3>CSS</h3>
 
                 </div>
                 <!-- card 3 -->
-                <div class="card-tugas" id="button" onclick="openLinkInNewTab(this)" data-link="https://id.wikipedia.org/wiki/Canva">
+                <div class="card-tugas" id="button" onclick="openLinkInNewTab(this)"
+                    data-link="https://id.wikipedia.org/wiki/Canva">
                     <img src="./img/canva-svgrepo-com.svg" alt="" class="ikon">
                     <h3>CANVA</h3>
                 </div>
                 <!-- card 3 -->
-                <div class="card-tugas" id="button" onclick="openLinkInNewTab(this)" data-link="https://id.wikipedia.org/wiki/CapCut">
+                <div class="card-tugas" id="button" onclick="openLinkInNewTab(this)"
+                    data-link="https://id.wikipedia.org/wiki/CapCut">
                     <img src="./img/capcut-svgrepo-com.svg" alt="" class="ikon">
                     <h3>CAPCUT</h3>
                 </div>
                 <!-- card 3 -->
-                <div class="card-tugas" id="button" onclick="openLinkInNewTab(this)" data-link="https://id.wikipedia.org/wiki/Figma ">
+                <div class="card-tugas" id="button" onclick="openLinkInNewTab(this)"
+                    data-link="https://id.wikipedia.org/wiki/Figma ">
                     <img src="./img/figma-svgrepo-com.svg" alt="" class="ikon">
                     <h3>FIGMA</h3>
                 </div>
@@ -122,11 +128,11 @@
             </div>
         </section>
 
-        <section class="tugas-section" id="tugas">
+        <section class="tugas-section">
             <h2 class="tittle-task">My <span class="underlined"> <strong style="color: gold;">Project</strong> </span>
             </h2>
             <div class="kartu-tugas">
-                <div class="card">
+                <div class="card" id="tugas">
 
                     <!-- tugas 1 -->
                     <div class="card-tugas">
@@ -134,8 +140,8 @@
                             <img src="./img/code.jpg" alt="">
                             <h6 class="card-title"> Kalkulator Zakat </h6>
                             <p class="card-text">Tugas membuat <br>kalkulator zakat menggunakan JS</p>
-                            <button class="btn" id="button"
-                                data-link="https://github.com/ahmdsan/Kalkulator-zakat.git" onclick="openLinkInNewTab(this)">Github</button>
+                            <button class="btn" id="button" data-link="https://github.com/ahmdsan/Kalkulator-zakat.git"
+                                onclick="openLinkInNewTab(this)">Github</button>
                         </a>
                     </div>
                     <!-- tugas 2 -->
@@ -145,7 +151,8 @@
                             <h6 class="card-title"> Lampu lalu-lintas </h6>
                             <p class="card-text">Tugas membuat <br>simulasi lampu lalu-lintas menggunakan JS</p>
                             <button class="btn" id="button"
-                                data-link="https://github.com/ahmdsan/lampu-merah-project.git" onclick="openLinkInNewTab(this)">Github</button>
+                                data-link="https://github.com/ahmdsan/lampu-merah-project.git"
+                                onclick="openLinkInNewTab(this)">Github</button>
                         </a>
                     </div>
                     <!-- tugas 3 -->
@@ -155,7 +162,8 @@
                             <h6 class="card-title"> Kalkulator</h6>
                             <p class="card-text">Tugas membuat kalkulator menggunakan JS</p>
                             <button class="btn" id="button"
-                                data-link="https://github.com/ahmdsan/kalkulator-project.git" onclick="openLinkInNewTab(this)">Github</button>
+                                data-link="https://github.com/ahmdsan/kalkulator-project.git"
+                                onclick="openLinkInNewTab(this)">Github</button>
                         </a>
                     </div>
                     <!-- tugas 4 -->
@@ -165,7 +173,8 @@
                             <h6 class="card-title">landing page </h6>
                             <p class="card-text">Tugas membuat landing page <br>menggunakan HTML dan CSS</p>
                             <button class="btn" id="button"
-                                data-link="https://github.com/ahmdsan/landing-page-iphone.git" onclick="openLinkInNewTab(this)">Github</button>
+                                data-link="https://github.com/ahmdsan/landing-page-iphone.git"
+                                onclick="openLinkInNewTab(this)">Github</button>
                         </a>
                     </div>
                     <!-- tugas 5 -->
@@ -174,8 +183,8 @@
                             <img src="./img/code.jpg" alt="">
                             <h6 class="card-title"> Todo list project </h6>
                             <p class="card-text">Tugas membuat todo list menggunakan JS</p>
-                            <button class="btn" id="button"
-                                data-link="https://github.com/ahmdsan/todo-list-project.git" onclick="openLinkInNewTab(this)">Github</button>
+                            <button class="btn" id="button" data-link="https://github.com/ahmdsan/todo-list-project.git"
+                                onclick="openLinkInNewTab(this)">Github</button>
                         </a>
                     </div>
                     <!-- tugas 6 -->
@@ -185,7 +194,8 @@
                             <h6 class="card-title"> Validasi Project</h6>
                             <p class="card-text">Tugas membuat validasi SIM menggunakan JS</p>
                             <button class="btn" id="button"
-                                data-link="https://github.com/ahmdsan/validasi-sim-project.git" onclick="openLinkInNewTab(this)">Github</button>
+                                data-link="https://github.com/ahmdsan/validasi-sim-project.git"
+                                onclick="openLinkInNewTab(this)">Github</button>
                         </a>
                     </div>
 
@@ -198,24 +208,25 @@
 
 <section class="kontak">
     <div class="title-footer" style="color: #ddd;">
-    <h1>Contact me</h1>
-    <h2>Hasan Ahmad Athari</h2>
-    <div class="kontak">
-        <div class="card-kontak">
-            <a href="https://wa.me/6285880038137" target="_blank"><img src="./img/whats-app-svgrepo-com.svg" alt=""></a>
-        </div>
+        <h1>Contact me</h1>
+        <h2>Hasan Ahmad Athari</h2>
+        <div class="kontak">
+            <div class="card-kontak">
+                <a href="https://wa.me/6285880038137" target="_blank"><img src="./img/whats-app-svgrepo-com.svg"
+                        alt=""></a>
+            </div>
 
-        <div class="card-kontak">
-            <a href="https://www.instagram.com/ahmd_san.id/" target="_blank"><img src="./img/instagram-svgrepo-com.svg"
-                    alt=""></a>
+            <div class="card-kontak">
+                <a href="https://www.instagram.com/ahmd_san.id/" target="_blank"><img
+                        src="./img/instagram-svgrepo-com.svg" alt=""></a>
+            </div>
         </div>
-    </div>
 </section>
 
-    <footer class="main-footer">
-        <p>Dibuat dengan HTML, CSS, dan sedikit taburan JS</p>
-        <p>&copy;Copyright by Ahmd_san</p>
-</div>
+<footer class="main-footer">
+    <p>Dibuat dengan HTML, CSS, dan sedikit taburan JS</p>
+    <p>&copy;Copyright by Ahmd_san</p>
+    </div>
 </footer>
 
 <script src="./portfolio.js"></script>

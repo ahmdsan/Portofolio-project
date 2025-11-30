@@ -19,3 +19,4 @@ https://wa.me/6285880038137
                     <button type="button" class="btn-kontak" id="button" data-link="https://www.instagram.com/ahmd_san.id/" onclick="openLinkInNewTab(this)"><img src="./img/whats-app-svgrepo-com.svg" alt=""></a>
                 </div>
             </div>
+            

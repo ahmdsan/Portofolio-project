@@ -46,16 +46,6 @@ function openLinkInNewTab(button) {
         window.open(linkUrl, "_blank");
     }
 
-
-   for (var i = 0; i < tugas.length; i++) {
-        var li = document.createElement("li");
-        li.className = "item-tugas";
-        li.innerHTML =
-            "<span>" + tugas[i] +'</span><button onclick="hapus(' +i +')">Hapus</button>'
-            daftar.appendChild(li)
-    }
-
-    
 const btn = document.getElementById("button")  
 
 btn.addEventListener("click", function (){
